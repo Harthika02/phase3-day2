@@ -1,0 +1,15 @@
+body{
+        background-color:#f8f9fa;
+    }
+
+    .employee-card{
+        transition:0.3s;
+    }
+
+    .employee-card:hover{
+        transform:translateY(-5px);
+    }
+
+    .section-title{
+        margin:30px 0 20px;
+    }
